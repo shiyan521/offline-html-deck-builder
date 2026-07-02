@@ -1,0 +1,13 @@
+# 编辑器临时文件
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# 系统
+Thumbs.db
+
+# 演示稿本地调试产物
+*-draft.html
+*.local.html
