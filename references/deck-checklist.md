@@ -1,23 +1,22 @@
-# Offline Deck Checklist
+# 离线演示稿检查清单
 
-## Content
+## 内容
 
-- The title names the actual topic.
-- Each slide has one job.
-- The recommendation is explicit.
-- Supporting details do not crowd the main claim.
+- 标题要直接点出真实主题。
+- 每一页只做一件事。
+- 结论要明确。
+- 辅助信息不要挤占主张。
 
-## File
+## 文件
 
-- The deck is a single `.html` file.
-- CSS is embedded.
-- No external font, CDN, remote image, or online script is required.
-- The file opens locally.
+- 演示稿是单个 `.html` 文件。
+- CSS 已内嵌。
+- 不依赖外部字体、CDN、远程图片或在线脚本。
+- 文件能本地直接打开。
 
-## Visual QA
+## 视觉检查
 
-- Text does not overflow on laptop width.
-- Cards or panels do not nest inside other cards.
-- The palette is not one-note.
-- Mobile view remains readable.
-
+- 笔记本宽度下文本不溢出。
+- 卡片或面板不要套进别的卡片里。
+- 配色不要只有一种味道。
+- 手机视图仍然可读。

@@ -1,28 +1,27 @@
-# Offline HTML Deck Builder
+# 离线 HTML 演示稿生成器
 
-A Codex skill and starter template for turning proposals, briefings, retrospectives, and product narratives into offline single-file HTML decks.
+这是一个 Codex 技能和起步模板，用来把提案、汇报、复盘和产品叙事做成离线单文件 HTML 演示稿。
 
-This is useful when:
+适合下面这些场景：
 
-- PDF is too hard to edit.
-- PPT style keeps drifting.
-- online links have permission or loading problems.
-- the reader just needs a clean local artifact.
+- PDF 太难改。
+- PPT 风格老是漂。
+- 在线链接有权限或加载问题。
+- 读者只需要一个干净的本地成品。
 
-## Files
+## 文件
 
-- `SKILL.md`: workflow instructions.
-- `assets/basic-deck-template.html`: single-file starter deck.
-- `references/deck-checklist.md`: offline QA checklist.
+- `SKILL.md`：工作流说明。
+- `assets/basic-deck-template.html`：单文件起步模板。
+- `references/deck-checklist.md`：离线 QA 清单。
 
-## Workflow
+## 工作流
 
-1. Review source material.
-2. Write the copy-first slide outline.
-3. Build the single-file HTML deck.
-4. Open and verify locally.
+1. 先看源材料。
+2. 先写文案优先的页面大纲。
+3. 再做成单文件 HTML 演示稿。
+4. 本地打开并检查。
 
-## License
+## 许可证
 
-MIT.
-
+MIT。

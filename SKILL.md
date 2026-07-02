@@ -1,63 +1,62 @@
 ---
 name: offline-html-deck-builder
-description: Build an offline single-file HTML deck from a briefing, proposal, retrospective, or product narrative. Use when the user needs a shareable local deck that avoids PDF lock-in, presentation software drift, and external asset dependencies.
+description: 将提案、汇报、复盘或产品叙事做成离线单文件 HTML 演示稿。适用于用户需要一个可分享的本地演示稿，避免 PDF 锁死、演示软件漂移和外部资源依赖。
 ---
 
-# Offline HTML Deck Builder
+# 离线 HTML 演示稿生成器
 
-Use this skill when the output should be a shareable deck, but a PDF or slide file would be too rigid.
+当输出应该是一个可分享的演示稿，但 PDF 或幻灯片文件又太死板时，就用这个技能。
 
-The default output is a single local HTML file with embedded CSS and no external dependencies.
+默认输出是一个本地单文件 HTML，内嵌 CSS，不依赖外部资源。
 
-## Workflow
+## 工作流
 
-1. Assess the source material.
-   - What is the deck for?
-   - Who will read it?
-   - What decision or understanding should change?
+1. 评估源材料。
+   - 这份演示稿是给什么用的？
+   - 谁会看？
+   - 想让读者改变什么判断或理解？
 
-2. Produce a copy-first outline.
-   - Title.
-   - Narrative spine.
-   - 6 to 12 slides.
-   - One main claim per slide.
+2. 先产出文案优先的大纲。
+   - 标题。
+   - 叙事主线。
+   - 6 到 12 页。
+   - 每页只放一个主张。
 
-3. Build the single-file HTML.
-   - Embed CSS.
-   - Avoid external fonts, CDNs, remote images, and online scripts.
-   - Keep layout readable on normal laptop screens.
+3. 构建单文件 HTML。
+   - 内嵌 CSS。
+   - 避免外部字体、CDN、远程图片和在线脚本。
+   - 保证在普通笔记本屏幕上仍然好读。
 
-4. Verify offline.
-   - Open the file locally.
-   - Check that all slides render.
-   - Check that text does not overflow.
-   - Check that the deck still works without network access.
+4. 离线验证。
+   - 本地打开文件。
+   - 检查所有页面是否渲染。
+   - 检查文本有没有溢出。
+   - 检查断网后是否仍可用。
 
-## Slide Rules
+## 页面规则
 
-- One slide, one job.
-- Keep headings concrete.
-- Use data, examples, or contrast when possible.
-- Do not add decorative explanations about how to use the deck.
-- Prefer clean static layouts over fragile animations.
+- 一页只做一件事。
+- 标题要具体。
+- 能用数据、例子或对比就别空说。
+- 不要加说明书式的“如何使用这个演示稿”。
+- 优先用干净静态布局，不要依赖脆弱动画。
 
-## Output
+## 输出
 
-Produce:
+主输出：
 
 ```text
 deck.html
 README.md
 ```
 
-Optional:
+可选输出：
 
 ```text
 source-notes.md
 review-checklist.md
 ```
 
-## Safety
+## 安全
 
-Do not include private client names, internal numbers, account identifiers, or confidential screenshots in a public template.
-
+公共模板里不要放私有客户名、内部编号、账号标识或保密截图。
