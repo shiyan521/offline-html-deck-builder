@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offline HTML Deck</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #161616;
+      --muted: #5f6368;
+      --line: #d9dde3;
+      --paper: #f7f7f4;
+      --accent: #0f766e;
+      --accent-2: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    main {
+      width: min(1120px, calc(100vw - 40px));
+      margin: 0 auto;
+      padding: 24px 0 56px;
+    }
+    section {
+      min-height: 680px;
+      padding: 56px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      align-content: center;
+      gap: 28px;
+    }
+    .kicker {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+    h1, h2 {
+      margin: 0;
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+    h1 { font-size: 68px; max-width: 920px; }
+    h2 { font-size: 48px; max-width: 860px; }
+    p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 22px;
+      line-height: 1.45;
+      max-width: 760px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 22px;
+      background: #fff;
+      min-height: 160px;
+    }
+    .panel strong {
+      display: block;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+    .panel span {
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.4;
+    }
+    .metric {
+      font-size: 76px;
+      line-height: 1;
+      color: var(--accent-2);
+      font-weight: 700;
+    }
+    @media (max-width: 760px) {
+      main { width: min(100vw - 24px, 720px); }
+      section {
+        min-height: 620px;
+        padding: 36px 16px;
+      }
+      h1 { font-size: 42px; }
+      h2 { font-size: 34px; }
+      p { font-size: 18px; }
+      .grid { grid-template-columns: 1fr; }
+      .metric { font-size: 52px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <div class="kicker">Briefing</div>
+      <h1>Replace This With The Deck Title</h1>
+      <p>Use this first slide to state the literal subject, not a vague slogan.</p>
+    </section>
+
+    <section>
+      <div class="kicker">Problem</div>
+      <h2>The current workflow creates avoidable drag.</h2>
+      <p>Describe the practical tension, who feels it, and what breaks if nothing changes.</p>
+    </section>
+
+    <section>
+      <div class="kicker">Evidence</div>
+      <div class="metric">3x</div>
+      <p>Use one memorable number or fact. Keep the explanation short enough to scan.</p>
+    </section>
+
+    <section>
+      <div class="kicker">Options</div>
+      <h2>Three paths are available.</h2>
+      <div class="grid">
+        <div class="panel"><strong>Option A</strong><span>Fastest, but least durable.</span></div>
+        <div class="panel"><strong>Option B</strong><span>Balanced path with reusable outputs.</span></div>
+        <div class="panel"><strong>Option C</strong><span>Most complete, but slower and heavier.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="kicker">Recommendation</div>
+      <h2>Choose the path that creates a reusable artifact.</h2>
+      <p>Close with the decision, not a recap of everything the reader just saw.</p>
+    </section>
+  </main>
+</body>
+</html>
+
